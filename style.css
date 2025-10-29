@@ -1,0 +1,55 @@
+
+
+/* General Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+
+
+.hero h1 {
+  text-shadow: 2px 2px 10px rgba(108, 117, 239, 0.5);
+}
+
+/* Feature Cards */
+.feature-card {
+  transition: all 0.3s ease;
+}
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Resource Section */
+.resource-section {
+  background: linear-gradient(135deg, hsl(247, 88%, 60%) 0%, #6610f2 100%);
+}
+.resource-card img {
+  height: 180px;
+  object-fit: cover;
+}
+.resource-card:hover {
+  transform: scale(1.03);
+  transition: 0.3s ease;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+  background-color: #000;
+}
+footer a:hover {
+  color: #0d6efd;
+}
+
+
+
